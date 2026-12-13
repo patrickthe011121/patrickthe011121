@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Good IT Professional<br>
+I am a skilled IT professional with a strong technical background. I am more comfortable working in technical roles, focusing on IT operations, infrastructure, troubleshooting, and system administration rather than software development or programming.<br>
 
 
 ## 🌐 Socials:
